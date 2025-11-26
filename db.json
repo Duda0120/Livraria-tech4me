@@ -1,0 +1,60 @@
+{
+  "livros": [
+    {
+      "id": 1,
+      "nome": "Binding 13: 1",
+      "valor": 99.99,
+      "descricao": "Johnny Kavanagh é extremamente popular: astro do rugby, cheio de amigos e com uma vida que deveria ser perfeita. Mas ele esconde uma lesão séria que pode acabar com sua carreira — por isso, não pode ter distrações… muito menos uma namorada.",
+      "imagem": "https://m.media-amazon.com/images/I/81qgQ2eFh3L._SY466_.jpg"
+    },
+    {
+      "id": 2,
+      "nome": "Nunca minta",
+      "valor": 34.99,
+      "descricao": "Recém-casados, eles vão visitar um casarão antigo no meio de uma floresta no estado de Nova York. No entanto, durante a viagem até a mansão que pertenceu à Dra. Adrienne Hale - uma renomada psiquiatra que desapareceu sem deixar vestígio três anos antes -, uma nevasca terrível começa a cair. Quando chegam ao destino, Tricia percebe de cara que há algo de errado; afinal, por que haveria uma luz acesa no segundo andar de uma casa vazia há tanto tempo?",
+      "imagem": "https://m.media-amazon.com/images/I/81-Hk3onFyL._SY425_.jpg"
+    },
+    {
+      "id": 3,
+      "nome": "A paciente silenciosa",
+      "valor": 29.99,
+      "descricao": "Alicia Berenson tinha uma vida perfeita. Ela era uma pintora famosa casada com um fotógrafo bem-sucedido e morava numa área nobre de Londres que dá para o parque de Hampstead Heath. Certa noite, Gabriel, seu marido, voltou tarde para casa depois de um ensaio para a Vogue , e de repente a vida de Alicia mudou completamente...",
+      "imagem": "https://m.media-amazon.com/images/I/81mlxX55VyL._SY466_.jpg"
+    },
+        {
+      "id": 4,
+      "nome": "Quarta Asa (The Empyrean Livro 1)",
+      "valor": 44.99,
+      "descricao": "Violet Sorrengail, uma jovem de vinte anos, estava destinada a entrar na Divisão dos Escribas, levando uma vida relativamente tranquila entre os livros e as aulas de História. No entanto, a general comandante das forças de Navarre - também conhecida como sua mãe -, durona como as garras de um dragão, ordena que Violet se junte às centenas de candidatos que buscam se tornar a elite de seu país: cavaleiros de dragões.",
+      "imagem": "https://m.media-amazon.com/images/I/91d26e09EeL._SY466_.jpg"
+    },
+        {
+      "id": 5,
+      "nome": "FRAGMENTOS DO HORROR",
+      "valor": 69.99,
+      "descricao": "FRAGMENTOS DO HORROR é uma coleção de histórias curtas, perfeitas para quem quer experimentar o que essa mente tão delirante é capaz de produzir. Ito-san oferece ao leitor nove encontros com o desconhecido. Cada quadrinho pode ser fatal, cuidado!",
+      "imagem": "https://m.media-amazon.com/images/I/71+xcbKSGpL._SY342_.jpg"
+    },
+        {
+      "id": 6,
+      "nome": "Jujutsu Kaisen: Batalha de Feiticeiros Vol. 11 ",
+      "valor": 45.52,
+      "descricao": "Pessoas comuns e humanos modificados tomam conta da plataforma de metrô da estação Shibuya. Preso nesse ambiente cruel, Gojou consegue dominar as maldições, mas não sabe que a intenção do inimigo é confiná-lo! Enquanto isso, um aliado inesperado contata Itadori, que se apressa para chegar até seu professor!",
+      "imagem": "https://m.media-amazon.com/images/I/71zBO2JVYUL._SY466_.jpg"
+    },
+        {
+      "id": 7,
+      "nome": "My Hero Academia - Boku no Hero - Vol. 3",
+      "valor": 24.90,
+      "descricao": "Os alunos da turma 1-A estão tendo que aprender do pior jeito a real ameaça dos vilões e o que significa ser um herói. Contra o ataque frontal da Liga de Vilões – tudo para atrair o All Might e matá-lo -Deku e os outros parecem não conseguir executar nenhum tipo de reação eficaz…! Até que, finalmente, a esperança e a salvação, All Might chega para salvar o dia! E ele não está sorrindo! Será que ele sabe que era tudo uma armadilha e que os vilões detêm meios para, de fato, eliminar o Símbolo da Paz…?! ",
+      "imagem": "https://m.media-amazon.com/images/I/71wwkkPx5vL._SY425_.jpg"
+    },
+    {
+      "id": 8,
+      "nome": "Spy x Family Vol. 4",
+      "valor": 44.99,
+      "descricao": "Um plano de assassinato de um ministro de Westalis usando cães-bomba vem à tona! A família Forger sai em busca de um cãozinho para Anya, mas Twilight acaba sendo chamado para participar de um plano de emergência a fim de impedir o atentado...!! Enquanto isso, Anya encontra um misterioso cão, que por algum motivo parece conhecer a sua família...?!",
+      "imagem": "https://m.media-amazon.com/images/I/41spA1vILdL._SY445_SX342_ML2_.jpg"
+    }
+  ]
+}
